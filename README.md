@@ -1,4 +1,4 @@
-# brick_laying_arm_sim
+# Brick laying arm simulation
 
 This project simulates a robotic arm autonomously laying bricks
 using PyBullet. It explores robotic kinematics, linear algebra,
